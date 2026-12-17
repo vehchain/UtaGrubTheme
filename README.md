@@ -12,8 +12,6 @@ git clone --depth=1 https://github.com/vehchain/UtaGrubTheme && cd UtaGrubTheme 
 
 ### Manual installation
 1. Clone this repo:
-> [!NOTE]
-> You can also download the compressed files from the [latest release](https://github.com/vehchain/UtaGrubTheme/releases/latest).
 ```bash
 git clone --depth=1 https://github.com/vehchain/UtaGrubTheme.git
 cd UtaGrubTheme
